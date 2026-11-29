@@ -14,10 +14,13 @@ class member
     //virus scanners use unique identifiers to identify viruses, so we will use a unique identifier for each member
     void member_last_name(string ln);
     string member_last_name();
+
     void member_age(int age);
     int member_age();
+
     void membership_type(string mtype);
     string membership_type();
+    
     float membership_cost();
 
     protected:
